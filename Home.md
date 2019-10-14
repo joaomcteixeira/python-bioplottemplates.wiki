@@ -1,0 +1,9 @@
+Welcome to the python-bioplottemplates wiki!
+
+Deployment                                                                      
+==========                                                                      
+                                                                                
+```                                                                             
+python setup.py clean --all sdist bdist_wheel                                   
+twine upload --skip-existing dist/*.whl dist/*.gz                               
+```      
